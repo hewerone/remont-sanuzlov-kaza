@@ -1,0 +1,8 @@
+# HEWERONE STUDIO internal instructions, not part of the client website
+CODEX_INSTRUCTIONS.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
